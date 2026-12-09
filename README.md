@@ -1,4 +1,4 @@
 # apnacolleg
 This is my first git repository.
 <br>
-Author -Kumar
+Author -Kumar Prince
